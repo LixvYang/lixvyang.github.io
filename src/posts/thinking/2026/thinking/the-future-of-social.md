@@ -1,6 +1,6 @@
 ---
 icon: material-symbols:menu-book-outline
-date: 2026-11-04
+date: 2026-12-30
 isOriginal: true
 category:
   - notes
